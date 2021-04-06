@@ -2,6 +2,8 @@ Welcome to the genome_analysis wiki!
 
 Basic analyses:
 * Reads preprocessing: trimming + quality check (beforeand after)
+>* reads qc using fastqc
+>* then trimming using trimmomatic
 * Metagenome assembly.
 * Binning.
 * Quality check of assembly and bins.
