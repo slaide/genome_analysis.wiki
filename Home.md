@@ -1,5 +1,7 @@
 Welcome to the genome_analysis wiki!
 
+List of work to be done:
+
 Basic analyses:
 * Reads preprocessing: trimming + quality check (beforeand after)
 * Metagenome assembly.
