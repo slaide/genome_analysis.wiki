@@ -1,5 +1,9 @@
 quality check and trimming of reads
 * reads qc using fastqc cli https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ ca. 15m
+> $ fastqc seq1 ... seqn -o outdir
+> outdir must exist before run
+> input all dna sequences at once (rna at once, though in a separate run)
+> output should be different: rna sequencing should result in some very repetetive sequences, while dna should not
 * then trimming using trimmomatic http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf (no time mentioned in appendix II so probably not needed? 1-60 min per file for the other projects)
 * trimmed reads qc using fastqc again ca. 15m
 
