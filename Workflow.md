@@ -1,18 +1,45 @@
 quality check and trimming of reads
 * reads qc using fastqc cli https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ ca. 15m
-> $ fastqc seq1 ... seqn -o outdir
+
+> $ fastqc seq1_1.fastq.gz seq1_2.fastq.gz seq2_1.fastq.gz seq2_2.fastq.gz -o outdir
+
 > outdir must exist before run
-> input all dna sequences at once (rna at once, though in a separate run)
+
+> input all dna sequences at once (rna at once also, though in a separate run)
+
 > output should be different: rna sequencing should result in some very repetetive sequences, while dna should not
-* then trimming using trimmomatic http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf (no time mentioned in appendix II so probably not needed? 1-60 min per file for the other projects)
+
+* then trimming using trimmomatic http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf (no time mentioned in appendix II for this paper. 1-60 min per file for the other projects)
+
+> $ trimmomatic PE (paired end mode, not SE - single end mode)
+
+> -threads 2
+
+> -basein in_1.fastq.gz (in_2.fastq.gz will automatically be selected in addition)
+
+> -baseout out_dir
+
+> ILLUMINACLIP:TruSeq3-SE:2:30:10 
+
+> LEADING:6 TRAILING:6 #remove all bases with qc below 6, until first base has qc>6
+
+> SLIDINGWINDOW:4:15
+
+> AVQQUAL:20 # remove reads with average quality below 20
+
+> MINLEN:30 # remove reads with len under 30
 * trimmed reads qc using fastqc again ca. 15m
 
 metagnome assembly
-* using megahit --kmin-1pass https://github.com/voutcn/megahit ca. 6h
+* using megahit https://github.com/voutcn/megahit ca. 4.5h
+
+> megahit -t 2 --kmin-1pass # settings from student manual to avoid crash due to oom
+
+> --k-min 65 --k-max 105 --k-step 10 #settings from paper
 
 metagenome assembly qc
-* using quast http://quast.sourceforge.net/docs/manual.html ca. 45m
-* using mapping with BWA (also used for other purposes, need to look into this further) ca. 4-6h
+* using quast http://quast.sourceforge.net/docs/manual.html ca. 2m (metaquast is also available, but that was not finished after 2 hours so i used quast. the scores differ between the programs, and metaquast is more 'specific' to metagenome assemblies, though there is no apparent advantage for this application) 
+* [using mapping with BWA (also used for other purposes, need to look into this further) ca. 4-6h]
 
 binning (assembly contigs from different organisms into separate genomes)
 * using metabat https://bitbucket.org/berkeleylab/metabat/wiki/Home ca. 30m
