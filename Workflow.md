@@ -38,7 +38,7 @@ binning (assembly contigs from different organisms into separate genomes)
 
 binning qc
 * using checkm https://github.com/Ecogenomics/CheckM/wiki/Quick-Start ca. 2h
-* > for lineage_wf use 4 cores and flag --reduced_tree (otherwise will oom), also rename files with dots in their names (default naming scheme from metabat)
+> for lineage_wf use 4 cores and flag --reduced_tree (otherwise will oom), also rename files with dots in their names (default naming scheme from metabat)
 
 metagenome annotation
 * using Prokka https://github.com/tseemann/prokka ca. 1h
