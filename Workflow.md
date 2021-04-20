@@ -2,8 +2,8 @@ quality check and trimming of reads
 * reads qc using fastqc cli https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ ca. 15m
 > output should be different between rna and dna: rna sequencing should result in some very repetetive sequences, while dna should not \
 > $ fastqc \
-> seq1_1.fastq.gz seq1_2.fastq.gz seq2_1.fastq.gz seq2_2.fastq.gz (input all sequences at once. all dna at once, next run all rna at once)
-> -o outdir (outdir must alredy exist) \
+> seq1_1.fastq.gz seq1_2.fastq.gz seq2_1.fastq.gz seq2_2.fastq.gz (input all sequences at once. all dna at once, next run all rna at once) \
+> -o outdir (outdir must alredy exist)
 
 * then trimming using trimmomatic http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf (no time mentioned in appendix II for this paper. 1-60 min per file for the other projects)
 > $ trimmomatic PE (paired end mode, not SE - single end mode) \
