@@ -17,7 +17,7 @@ quality check and trimming of reads
 > `MINLEN:30` # remove reads with len under 30
 
 * trimmed reads qc using fastqc again ca. 15m
-> expect quality in acceptable range for rna (dna was already fine)
+> expect quality in acceptable range for rna (dna was already fine) \
 > that in fact was the result of the run
 
 metagnome assembly
