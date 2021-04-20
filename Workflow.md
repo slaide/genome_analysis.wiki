@@ -1,5 +1,5 @@
 quality check and trimming of reads
-* reads qc using fastqc cli https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ ca. 15m
+* reads qc using fastqc cli https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ ca. 15m \
 > output should be different between rna and dna: rna sequencing should result in some very repetetive sequences, while dna should not \
 > `$ fastqc` \
 > `seq1_1.fastq.gz seq1_2.fastq.gz seq2_1.fastq.gz seq2_2.fastq.gz` (input all sequences at once. all dna at once, next run all rna at once)
