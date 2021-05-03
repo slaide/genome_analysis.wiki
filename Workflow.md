@@ -35,10 +35,13 @@ metagenome assembly qc
 
 binning (assembly contigs from different organisms into separate genomes)
 * using metabat https://bitbucket.org/berkeleylab/metabat/wiki/Home ca. 30m
+* 26 bins found
 
 binning qc
 * using checkm https://github.com/Ecogenomics/CheckM/wiki/Quick-Start ca. 2h
 > for lineage_wf use 4 cores and flag --reduced_tree (otherwise will oom), also rename files with dots in their names (default naming scheme from metabat)
+* paper cleaned bins using `checkm modify` where outliers were removed, according to: gc content, coding content and tetranucleotide frequency. i could not get that to work (checkm modiy takes a file as input where 'to be removed' contigs are marked, but i dont know in which format, checkm outliers might produce suche a file, but if i tell the outerliers function to just take a fa file, it complains about gene file missing, while saying it is incompatible with the gene option ???, and when provided with the faa files from the checkm qc that do include gene files, the program crashes with some python key error)
+* so i have filtered the bins manually: all bins with contamination above or completeness under 10% are removed, so out of 26 bins from metabat, 17 remain
 
 metagenome annotation
 * using Prokka https://github.com/tseemann/prokka ca. 1h
