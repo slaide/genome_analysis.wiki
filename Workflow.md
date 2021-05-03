@@ -51,8 +51,10 @@ phylogenetic placement (organisms novel?)
 * Phylophlan (reconstruct highly accurate phylogeny) contrary to student manual, this is installed on uppmax (v0.99?) https://github.com/biobakery/phylophlan ca. 6h
 
 expression analysis
+* map rna to genomic data using BWA http://bio-bwa.sourceforge.net/bwa.shtml ca. 4-6h \
+> script file used for paper contains trimmed rna reads in a file call *_combined_trimmed.fastq (one such file per sample, of which we have two, i think). in combination with the script using alignment functions for _single_ ended reads, even though we actually have paired end ones, makes me guess that they pooled the forward and reverse rna reads. with the bins genomes also pooled, it becomes apparent that the mapping process does not require separation of any of the data (aside from separation of dna/rna). \
+> ergo the paired end rna reads have been pooled for processing with bwa
 * transcriptome assembly using trinity v2.4.0 https://github.com/trinityrnaseq/trinityrnaseq/wiki/Running-Trinity (might also be omitted since mapping can suffice, would be better to do both though, just to be sure) (also no time mentioned for project 4, so mapping might be enough?)
-* map rna to genomic data using BWA http://bio-bwa.sourceforge.net/bwa.shtml ca. 4-6h
 * read counting using HTSeq (python package) (bam alignment files must be sorted by position before, and feature files .gff must not contain nucleotide sequences, remove manually if necessary) https://htseq.readthedocs.io/en/release_0.9.1/count.html#count (again, no time mentioned for project 4, so maybe not required?)
 * (differential expression between bins using R package DESeq2 (in Bioconductor package), cannot be done for metagenomic project?)
 
