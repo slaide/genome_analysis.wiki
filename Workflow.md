@@ -36,15 +36,18 @@ metagenome assembly qc
 binning (assembly contigs from different organisms into separate genomes)
 * using metabat https://bitbucket.org/berkeleylab/metabat/wiki/Home ca. 30m
 * 26 bins found
+* one fa (fasta) file per bin produced that contains all contigs of this bin
 
 binning qc
 * using checkm https://github.com/Ecogenomics/CheckM/wiki/Quick-Start ca. 2h
 > for lineage_wf use 4 cores and flag --reduced_tree (otherwise will oom), also rename files with dots in their names (default naming scheme from metabat)
+* per bin, 4 files containing identified genes, lineage-specific marker genes and marker sets, genome statistics and placement in reference genome tree (using marker genes)
 * paper cleaned bins using `checkm modify` where outliers were removed, according to: gc content, coding content and tetranucleotide frequency. i could not get that to work (checkm modiy takes a file as input where 'to be removed' contigs are marked, but i dont know in which format, checkm outliers might produce suche a file, but if i tell the outerliers function to just take a fa file, it complains about gene file missing, while saying it is incompatible with the gene option ???, and when provided with the faa files from the checkm qc that do include gene files, the program crashes with some python key error)
 * so i have filtered the bins manually: all bins with contamination above or completeness under 10% are removed, so out of 26 bins from metabat, 17 remain
 
 metagenome annotation
 * using Prokka https://github.com/tseemann/prokka ca. 1h
+* output per bin: among others, gff file (master file with sequences and annotations, can be viewed in artemis)
 
 phylogenetic placement (organisms novel?)
 * use blastn (search for existing similar genomes) https://www.ncbi.nlm.nih.gov/books/NBK279690/
@@ -54,9 +57,8 @@ expression analysis
 * map rna to genomic data using BWA http://bio-bwa.sourceforge.net/bwa.shtml ca. 4-6h \
 > script file used for paper contains trimmed rna reads in a file call *_combined_trimmed.fastq (one such file per sample, of which we have two, i think). in combination with the script using alignment functions for _single_ ended reads, even though we actually have paired end ones, makes me guess that they pooled the forward and reverse rna reads. with the bins genomes also pooled, it becomes apparent that the mapping process does not require separation of any of the data (aside from separation of dna/rna). \
 > ergo the paired end rna reads have been pooled for processing with bwa
-* transcriptome assembly using trinity v2.4.0 https://github.com/trinityrnaseq/trinityrnaseq/wiki/Running-Trinity (might also be omitted since mapping can suffice, would be better to do both though, just to be sure) (also no time mentioned for project 4, so mapping might be enough?)
+* transcriptome assembly using trinity v2.4.0 https://github.com/trinityrnaseq/trinityrnaseq/wiki/Running-Trinity (might also be omitted since mapping can suffice?) (also no time mentioned for project 4, so mapping might be enough?)
 * read counting using HTSeq (python package) (bam alignment files must be sorted by position before, and feature files .gff must not contain nucleotide sequences, remove manually if necessary) https://htseq.readthedocs.io/en/release_0.9.1/count.html#count (again, no time mentioned for project 4, so maybe not required?)
-* (differential expression between bins using R package DESeq2 (in Bioconductor package), cannot be done for metagenomic project?)
 
 visualization of many different things, if wanted:
 * IGV (reads, genome/genomic annotation e.g. from Prokka annotation step) http://software.broadinstitute.org/software/igv/userguide
