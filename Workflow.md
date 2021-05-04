@@ -51,9 +51,11 @@ metagenome annotation
 
 phylogenetic placement (organisms novel?)
 * use blastn (search for existing similar genomes) https://www.ncbi.nlm.nih.gov/books/NBK279690/
-* Phylophlan (reconstruct highly accurate phylogeny) contrary to student manual, this is installed on uppmax (v0.99?) https://github.com/biobakery/phylophlan ca. 6h \
-> `phylophlan -d phylophlan -i ../binning_and_qc/binning_out` use phylophlan database as reference \
-> `--diversty high -f phylophlan.config` assume high diversity, since some of the marker genes from checkm are from the kingdom of bacteria in general (and also some from the kingdom of archaea)
+* Phylophlan (reconstruct highly accurate phylogeny) https://github.com/biobakery/phylophlan ca. 6h \
+> `phylophlan -i prokka_out` \
+> need to load python, biopython, muscle, FastTree and usearch/5.2.32 manually beforehand \
+> folder structure must be in a specific format. input for the program is then automaticall `./input/prokka_ou/*.faa` \
+> looks like it saves result from each step to be reused if the program is rerun with the same inputs
 
 expression analysis
 * map rna to genomic data using BWA http://bio-bwa.sourceforge.net/bwa.shtml ca. 4-6h \
