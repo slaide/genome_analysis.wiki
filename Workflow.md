@@ -52,7 +52,9 @@ metagenome annotation
 phylogenetic placement (organisms novel?)
 * use blastn (search for existing similar genomes) https://www.ncbi.nlm.nih.gov/books/NBK279690/
 * Phylophlan (reconstruct highly accurate phylogeny) https://github.com/biobakery/phylophlan ca. 6h \
-> `phylophlan -i prokka_out` \
+> `phylophlan -i -t prokka_out` \
+> `-i` does NOT specify the input! instead, it means that the input will be `i`ntegrated into the tree \
+> `-t` perform taxonomic refinement/correction \
 > need to load python, biopython, muscle, FastTree and usearch/5.2.32 manually beforehand \
 > folder structure must be in a specific format. input for the program is then automaticall `./input/prokka_ou/*.faa` \
 > looks like it saves result from each step to be reused if the program is rerun with the same inputs
