@@ -46,7 +46,13 @@ binning qc
 * so i have filtered the bins manually: all bins with contamination above or completeness under 10% are removed, so out of 26 bins from metabat, 17 remain
 
 metagenome annotation
-* using Prokka https://github.com/tseemann/prokka ca. 1h
+* using Prokka https://github.com/tseemann/prokka ca. 1h \
+> output gff files contain fasta sequences at the end. to remove: \
+> `wc -l file.gff` to count lines \
+> `awk -v line='##FASTA' '$0==line{print NR}' file.gff` to find line that begins the fasta section of the file \
+> `sed -n 'linewithfastaheader+1,linesinfilep' file.gff | sed /\>/g | wc -l` to count lines containing fasta sequences \
+> then make sure that the sum of linewithfastaheader+1+linescontainingfastasequences==linesinfile, which means that the fasta section is the last section of the file, and no important information afterwards is present \
+> then `head -linewithfastaheader file.gff > file_nofa.gff` to print the contents of the gff file without the fasta section to a new file
 * output per bin: among others, gff file (master file with sequences and annotations, can be viewed in artemis)
 
 phylogenetic placement (organisms novel?)
