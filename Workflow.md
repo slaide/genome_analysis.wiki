@@ -59,14 +59,19 @@ phylogenetic placement (organisms novel?)
 > folder structure must be in a specific format. input for the program is then automaticall `./input/prokka_ou/*.faa` \
 > looks like it saves result from each step to be reused if the program is rerun with the same inputs
 
-expression analysis
+rna mapping
 * map rna to genomic data using BWA http://bio-bwa.sourceforge.net/bwa.shtml ca. 4-6h \
 > script file used for paper contains trimmed rna reads in a file call *_combined_trimmed.fastq (one such file per sample, of which we have two, i think). in combination with the script using alignment functions for _single_ ended reads, even though we actually have paired end ones, makes me guess that they pooled the forward and reverse rna reads. with the bins genomes also pooled, it becomes apparent that the mapping process does not require separation of any of the data (aside from separation of dna/rna). \
-> ergo the paired end rna reads have been pooled for processing with bwa
-* transcriptome assembly using trinity v2.4.0 https://github.com/trinityrnaseq/trinityrnaseq/wiki/Running-Trinity (might also be omitted since mapping can suffice?) (also no time mentioned for project 4, so mapping might be enough?)
-* read counting using HTSeq (python package) (bam alignment files must be sorted by position before, and feature files .gff must not contain nucleotide sequences, remove manually if necessary) https://htseq.readthedocs.io/en/release_0.9.1/count.html#count (again, no time mentioned for project 4, so maybe not required?)
+> ergo the paired end rna reads have been pooled for processing with bwa \
+> for some bins, no rna has been mapped to them. reasons (aside from biological ones): code wrong, no disk space avilable when writing to those files, bin quality too low
 
-visualization of many different things, if wanted:
+expression analysis
+* read counting using HTSeq (python package) (bam alignment files must be sorted by position before, and feature files .gff must not contain nucleotide sequences, remove manually if necessary) https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
+
+visualization tools:
 * IGV (reads, genome/genomic annotation e.g. from Prokka annotation step) http://software.broadinstitute.org/software/igv/userguide
 * Artemis (view genomic annotation, e.g. from Prokka annotation step) ftp://ftp.sanger.ac.uk/pub/resources/software/artemis/artemis.pdf
-* Artemis Comparison Tool (ACT) for pairwise comparison of n dna sequences ftp://ftp.sanger.ac.uk/pub/resources/software/act/v17.0.1/act.pdf
+
+maybe useful tools, but probably not
+* transcriptome assembly: trinity v2.4.0 https://github.com/trinityrnaseq/trinityrnaseq/wiki/Running-Trinity (mapping should be enough for this paper)
+* Artemis Comparison Tool (ACT) for visual pairwise comparison of n dna sequences ftp://ftp.sanger.ac.uk/pub/resources/software/act/v17.0.1/act.pdf
