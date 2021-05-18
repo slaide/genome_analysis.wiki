@@ -72,7 +72,8 @@ rna mapping
 > `cat mapping_output.sam |  awk '{if ($3!="*" && substr($0,0,3)=="SRR"){print $3}}' | wc -l` can be used to count the lines (reads) that were mapped to some part of the (reference) genome
 
 expression analysis
-* read counting using HTSeq (python package) (bam alignment files must be sorted by position before, and feature files .gff must not contain nucleotide sequences, remove manually if necessary) https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
+* read counting using HTSeq (python package) (bam alignment files must be sorted by position before, and feature files .gff must not contain nucleotide sequences, remove manually if necessary) https://htseq.readthedocs.io/en/release_0.9.1/count.html#count \
+> each line of the output file contains the gene id and the number of rna reads mapped to it. the gene ids are not really useful though, what we want is the name/function of the protein. the prokka (mapping) output contains information about the predicted genes. for all genes, including those with no homologous protein in the uniprot database, an entry called product can be found in the file, which contains the name of the protein encoded by the gene, or 'hypothetical protein' if no similar gene could be found in the database. the gene name and uniprot id are also included for those genes that are similar to ones from uniprot.
 
 visualization tools:
 * IGV (reads, genome/genomic annotation e.g. from Prokka annotation step) http://software.broadinstitute.org/software/igv/userguide
