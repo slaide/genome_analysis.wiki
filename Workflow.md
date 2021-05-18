@@ -69,7 +69,7 @@ rna mapping
 * map rna to genomic data using BWA http://bio-bwa.sourceforge.net/bwa.shtml ca. 4-6h \
 > script file used for paper contains trimmed rna reads in a file call *_combined_trimmed.fastq (one such file per sample, of which we have two, i think). in combination with the script using alignment functions for _single_ ended reads, even though we actually have paired end ones, makes me guess that they pooled the forward and reverse rna reads. with the bins genomes also pooled, it becomes apparent that the mapping process does not require separation of any of the data (aside from separation of dna/rna). \
 > ergo the paired end rna reads have been pooled for processing with bwa \
-> for some bins, no rna has been mapped to them. reasons (aside from biological ones): code wrong, no disk space avilable when writing to those files, bin quality too low
+> `cat mapping_output.sam |  awk '{if ($3!="*" && substr($0,0,3)=="SRR"){print $3}}' | wc -l` can be used to count the lines (reads) that were mapped to some part of the (reference) genome
 
 expression analysis
 * read counting using HTSeq (python package) (bam alignment files must be sorted by position before, and feature files .gff must not contain nucleotide sequences, remove manually if necessary) https://htseq.readthedocs.io/en/release_0.9.1/count.html#count
