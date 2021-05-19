@@ -4,6 +4,8 @@ this is about mapping rna to the genome (to proposed genes)
 
 # Questions
 
+## Mapping Questions
+
 - What percentage of your reads map back to your contigs? Why do you think that
 is?
 - What potential issues can cause mRNA reads not to map properly to genes in the
@@ -14,3 +16,21 @@ projects?
 relate to the type of sequencing data you are mapping?
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
+
+## Post-Mapping Analysis (SAMTools)
+
+- What is the structure of a SAM file, and how does it relate to a BAM file?
+- What is the structure of vcf and bcf files?
+- How many SNPs and INDELs do you get?
+- How is the quality of those variants?
+- What is the difference between the variant quality, the mapping quality and the
+fastq quality?
+- How are these variantes distributed along the genome?
+
+## Read Counting Questions (HTSeq)
+
+- What is the distribution of the counts per gene? Are most genes expressed? How
+many counts would indicate that a gene is expressed?
+- In the metagenomics project, the data doesn’t offer enough statistical power for a
+differential expression analysis. Why not? What can you still tell from the data only
+from the read counts?
