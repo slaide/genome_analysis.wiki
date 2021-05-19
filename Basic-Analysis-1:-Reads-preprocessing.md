@@ -7,26 +7,19 @@ More data on these runs is available here, with an example of one run given: htt
 
 To determine the quality, and other statistics, of those reads, I performed a quality control (qc) step first. I used FastQC v0.11.9 for this (https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
-??? script? outdir must already exist and be empty when fastqc starts
+The script for the FastQC run to determine initial read quality can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/qc_pre_trim.sh).
+
 ??? results picture or similar
 
 The results showed that the quality of the metagenomic reads required no trimming, it was already in an acceptable range. The metatranscriptomic reads did require trimming, however.
 
 Trimming was performed by trimmomatic v0.36 (http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf).
 
-The trimmomatic settings used are shown below:
-* `$ trimmomatic PE` paired end mode
-* `-threads 2`
-* `-basein in_1.fastq.gz` paired end mode requires two files (forward and reverse reads), but trimmomatic will automaticall select in_2.fastq.gz based on the naming scheme of the first file (see trimmomatic documentation for more specific information on inferrable names)
-* `-baseout out_dir`
-* `ILLUMINACLIP:TruSeq3-SE:2:30:10` illumina specific clip settings
-* `LEADING:6 TRAILING:6` remove all bases with qc below 6, until first base has qc>6
-* `SLIDINGWINDOW:4:15` scan from 5' to 3' end, clip when average quality of window of size 15 falls below 4
-* `AVQQUAL:20` remove reads with average quality below 20
-* `MINLEN:30` remove reads with len under 30
+The script that executed trimmomatic can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/trim_rna.sh).
 
 The reads from both metatranscriptome runs were trimmed using this software.
 
 QC was performed afterwards, with the same settings as used before, to check if the trimming had the desired effect, which it had.
 
+The script for the FastQC run to determine trimmed read quality can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/qc_post_trim.sh).
 ??? pictures? dna qc will not be shown again here, since it was not trimmed because the quality was already sufficient
