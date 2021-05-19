@@ -14,7 +14,7 @@ Basic analyses:
 
 Extra analyses:
 * Abundance of different organisms/bins.
-* [Refine taxonomic ID of assembled genomes](google.com). TODO writing
+* [Refine taxonomic ID of assembled genomes](https://github.com/slaide/genome_analysis/wiki/Extra-Analysis-2:-Refine-taxonomic-ID-of-assembled-genomes). TODO writing
 * Metabolic pathway reconstructions for chosen bins
 * Analysis of expression data of chosen gene groups (i.e.: respiratory genes , genes involved in carbohydrate metabolism, etc).
 * Comparisons across bins (pathways, expression certaingenes groups, etc).
