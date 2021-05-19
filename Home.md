@@ -1,6 +1,8 @@
 Welcome to the genome_analysis wiki!
 
-List of work to be done:
+Below is the list of analysis that need to and therefore will be/were performed. Each chapter contains explanations on the respective steps, with links to the scripts containing the relevant code and explanation on the input and output files.
+
+An explanation on the arguments used for each program can be found in the [Workflow](https://github.com/slaide/genome_analysis/wiki/Workflow) section of this wiki.
 
 Basic analyses:
 * [Reads preprocessing: trimming + quality check (beforeand after)](https://github.com/slaide/genome_analysis/wiki/Basic-Analysis-1:-Reads-preprocessing) TODO missing figures
