@@ -1,7 +1,7 @@
 pre-trim qc
-* reads qc using fastqc cli https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ ca. 15m \
+* reads qc using fastqc cli https://www.bioinformatics.babraham.ac.uk/projects/fastqc/ ca. 15m
 * output should be different between rna and dna: rna sequencing should result in some very repetetive sequences, while dna should not \
-* `$ fastqc seq1_1.fastq.gz seq1_2.fastq.gz seq2_1.fastq.gz seq2_2.fastq.gz -o outdir`
+> `$ fastqc seq1_1.fastq.gz seq1_2.fastq.gz seq2_1.fastq.gz seq2_2.fastq.gz -o outdir`
 * input all sequences at once. so one run for all dna reads, and one for all rna reads
 * `-o outdir` : outdir must alredy exist
 
@@ -24,21 +24,20 @@ post-trim qc
 
 metagnome assembly
 * using megahit https://github.com/voutcn/megahit ca. 4.5h \
-* `megahit -t 2 --kmin-1pass` (settings from student manual to avoid crash due to oom) \
-* `--k-min 65 --k-max 105 --k-step 10` (settings from paper "using the following settings: -mink 65 -maxk 105 -step 10") \
-* `-1 $SNIC_TMP/in/SRR4342129_1.paired.trimmed.fastq.gz,$SNIC_TMP/in/SRR4342133_1.paired.trimmed.fastq.gz` (use combined data from both samples, from paper "The primary assembly utilized all reads") \
-* `-2 $SNIC_TMP/in/SRR4342129_2.paired.trimmed.fastq.gz,$SNIC_TMP/in/SRR4342133_2.paired.trimmed.fastq.gz`
+> `megahit -t 2 --kmin-1pass` (settings from student manual to avoid crash due to oom) \
+> `--k-min 65 --k-max 105 --k-step 10` (settings from paper "using the following settings: -mink 65 -maxk 105 -step 10") \
+> `-1 $SNIC_TMP/in/SRR4342129_1.paired.trimmed.fastq.gz,$SNIC_TMP/in/SRR4342133_1.paired.trimmed.fastq.gz` (use combined data from both samples, from paper "The primary assembly utilized all reads") \
+> `-2 $SNIC_TMP/in/SRR4342129_2.paired.trimmed.fastq.gz,$SNIC_TMP/in/SRR4342133_2.paired.trimmed.fastq.gz`
 
 metagenome assembly qc
 * using quast http://quast.sourceforge.net/docs/manual.html ca. 2m (metaquast is also available, but that was not finished after 2 hours so i used quast. the scores differ between the programs, and metaquast is more 'specific' to metagenome assemblies, though there is no apparent advantage for this application)
 > `quast.py -t 2 -o $SNIC_TMP/out_qc $SNIC_TMP/in/combined.contigs.fa`
-* [using mapping with BWA (also used for other purposes, need to look into this further) ca. 4-6h]
 * looks good, i think. for a metagenome nx graph it seems to follow expectations according to one reference (https://genomebiology.biomedcentral.com/articles/10.1186/gb-2012-13-12-r122)
 
 binning (assembly contigs from different organisms into separate genomes)
 * using metabat https://bitbucket.org/berkeleylab/metabat/wiki/Home ca. 30m
 * 26 bins found
-* one fa (fasta) file per bin produced that contains all contigs of this bin
+* one fa (fasta) file per bin produced, which each contain all contigs of that bin
 
 binning qc
 * using checkm https://github.com/Ecogenomics/CheckM/wiki/Quick-Start ca. 2h
