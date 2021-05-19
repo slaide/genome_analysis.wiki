@@ -5,6 +5,8 @@ For site D3, the metagenome run id is SRR4342133, and the metatranscriptome run 
 
 More data on these runs is available here, with an example of one run given: https://www.ncbi.nlm.nih.gov/sra/?term=SRR4342133
 
+# Pre-Trim QC
+
 To determine the quality, and other statistics, of those reads, I performed a quality control (qc) step first. I used FastQC v0.11.9 for this (https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
 
 The script for the FastQC run to determine initial read quality can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/qc_pre_trim.sh).
@@ -13,11 +15,15 @@ The script for the FastQC run to determine initial read quality can be found [he
 
 The results showed that the quality of the metagenomic reads required no trimming, it was already in an acceptable range. The metatranscriptomic reads did require trimming, however.
 
+# Trimming
+
 Trimming was performed by trimmomatic v0.36 (http://www.usadellab.org/cms/uploads/supplementary/Trimmomatic/TrimmomaticManual_V0.32.pdf).
 
 The script that executed trimmomatic can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/trim_rna.sh).
 
 The reads from both metatranscriptome runs were trimmed using this software.
+
+# Post-Trim QC
 
 QC was performed afterwards, with the same settings as used before, to check if the trimming had the desired effect, which it had.
 
