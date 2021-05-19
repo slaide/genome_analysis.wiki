@@ -1,6 +1,6 @@
 Welcome to the genome_analysis wiki!
 
-Below is the list of analysis that need to and therefore will be/were performed. Each chapter contains explanations on the respective steps, with links to the scripts containing the relevant code and explanation on the input and output files.
+Below is the list of analysis that need to and therefore will be/were performed. Each chapter contains explanations on the respective steps, with links to the scripts containing the relevant code and explanation on the input and output files. The Questions 'To think about' for each type of software are also included there.
 
 An explanation on the arguments used for each program can be found in the [Workflow](https://github.com/slaide/genome_analysis/wiki/Workflow) section of this wiki.
 
