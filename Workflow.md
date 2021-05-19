@@ -11,7 +11,7 @@ trimming
 * `-basein in_1.fastq.gz` paired end mode requires two files (forward and reverse reads), but trimmomatic will automaticall select in_2.fastq.gz based on the naming scheme of the first file (see trimmomatic documentation for more specific information on inferrable names)
 * `-baseout out_dir`
 * `ILLUMINACLIP:TruSeq3-SE:2:30:10` illumina specific clip settings
-* `LEADING:6 TRAILING:6` remove all bases with qc below 6, until first base has qc>6
+* `LEADING:6 TRAILING:6` remove all bases with qc below 6, until first base has qc>6 (LEADING: start at beginning/left side of read, TRAILING: start at end/right side of read)
 * `SLIDINGWINDOW:4:15` scan from 5' to 3' end, clip when average quality of window of size 15 falls below 4
 * `AVQQUAL:20` remove reads with average quality below 20
 * `MINLEN:30` remove reads with len under 30
