@@ -3,7 +3,7 @@ Welcome to the genome_analysis wiki!
 List of work to be done:
 
 Basic analyses:
-* Reads preprocessing: trimming + quality check (beforeand after)
+* [Reads preprocessing: trimming + quality check (beforeand after)](https://github.com/slaide/genome_analysis/wiki/Basic-Analysis-1:-Reads-preprocessing)
 * Metagenome assembly.
 * Binning.
 * Quality check of assembly and bins.
