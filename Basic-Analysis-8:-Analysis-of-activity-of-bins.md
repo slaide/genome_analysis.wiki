@@ -1,0 +1,1 @@
+Analysis of activity of bins page
