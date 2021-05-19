@@ -29,3 +29,16 @@ QC was performed afterwards, with the same settings as used before, to check if 
 
 The script for the FastQC run to determine trimmed read quality can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/qc_post_trim.sh).
 ??? pictures? dna qc will not be shown again here, since it was not trimmed because the quality was already sufficient
+
+# Questions
+
+## Read QC
+
+* What is the structure of a FASTQ file?
+* How is the quality of the data stored in the FASTQ files? How are paired reads
+identified?
+* How is the quality of your data?
+* What can generate the issues you observe in your data? Can these cause any
+problems during subsequent analyses?
+
+## Trimming
