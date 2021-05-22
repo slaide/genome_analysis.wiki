@@ -16,8 +16,10 @@ I used the settings listed below:
 you get any)?
 * What intermediate steps generate informative output about the assembly?
 * How many contigs do you expect? How many do you obtain?
-* What is the difference between a ‘contig’ and a ‘unitig’?
-* What is the difference between a ‘contig’ and a ‘scaffold’?
+* What is the difference between a ‘contig’ and a ‘unitig’? \
+> A unitig is a group of reads that can be aligned in a way where they overlap each other (partially), with no gaps in the resulting sequence, and no mismatches. A contig contains multiple unitigs, also aligned in a way where there is no gap in the resulting sequence, though this resulting sequence may be the consensus of the unitigs (mismatches solved by using the most common base in that position).
+* What is the difference between a ‘contig’ and a ‘scaffold’? \
+> A scaffold is a group of contigs, ordered in a known way. This order represents a sequence of known length, where contigs may overlap (mismatches solved e.g. using consensus), and the sequence may include gaps of known length (either proof or estimation of gap size is valid).
 * What are the k-mers? What k-mer(s) should you use? What are the problems and
 benefits of choosing a small kmer? And a big k-mer? \
 > k-mers are sequences of length k. They are used for assembly because there is a fixed number of possible k-mers for each k, which makes hashing these values very efficient, which can be used for fast assembly, where identical k-mers can be extended until certain criteria are met. \
