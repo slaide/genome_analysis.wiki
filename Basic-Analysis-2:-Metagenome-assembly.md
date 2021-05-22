@@ -19,9 +19,16 @@ you get any)?
 * What is the difference between a ‘contig’ and a ‘unitig’?
 * What is the difference between a ‘contig’ and a ‘scaffold’?
 * What are the k-mers? What k-mer(s) should you use? What are the problems and
-benefits of choosing a small kmer? And a big k-mer?
+benefits of choosing a small kmer? And a big k-mer? \
+> k-mers are sequences of length k. They are used for assembly because there is a fixed number of possible k-mers for each k, which makes hashing these values very efficient, which can be used for fast assembly, where identical k-mers can be extended until certain criteria are met. \
+> There is no k value that is guaranteed to produce good results, so I used the same values the paper, which we are supposed to replicate, use as well. (k=65,75,85,95,105) \
+> A smaller k can lead to better results because a larger number of overlapping regions can be found. The biggest downside is related to its advantage: More matches means more sequence matches to be extended etc., which can lead to massive increases in required cpu hours. \
+> The dis-/advantages of big k values are the inverse of the points mentioned for small k values: smaller overlapping regions will be missed, which also means that less cpu hours are required.
 * Some assemblers can include a read-correction step before doing the assembly.
-What is this step doing?
-* How different do different assemblers perform for the same data?
+What is this step doing? \
+> ????
+* How different do different assemblers perform for the same data? \
+> ???? The result depends on the algorithm implemented in the assembler, so there is no general answer. For similar settings the assemblers should produce similar results, but there is no general proof to verify this assumption, and it is also heavily dependent on the assembler.
 * Can you see any other letter appart from AGTC in your assembly? If so, what are
-those?
+those? \
+> I cannot see any other letters (outside of the sequence names). See [this script](https://github.com/slaide/genome_analysis/blob/master/assembly_and_qc/check_nucleotide_letters.py) that was used to answer this question.
