@@ -9,4 +9,5 @@ to classify contigs into bins. What are they? Why are they suitable features to 
 > Tetranucleotide frequencies is the set of frequencies for all possible nucleotide 4-mers. Contig coverage is an aggregation of the number of reads covering each segment of a contig. Tetranucleotide frequencies can be characteristic for certain clade, and contig coverage will be a similar value for all contigs from the same organism. These metrics combined can be a good way to determine which bin each contig belongs into.
 - Check how many contigs you have in your metagenome assembly. And look at
 how many contigs are in your bins.
-- Do the numbers add up? Is this expected? What does it mean?
+- Do the numbers add up? Is this expected? What does it mean? \
+> the numbers dont quite add up, which is possible. From the metabat output: `Number of target contigs: 13327 of large (>= 2500) and 48182 of small ones (>=1000 & <2500).` and `92.73% (67943318 bases) of large (>=2500) and 0.00% (0 bases) of small (<2500) contigs were binned.`. ???what does this mean???
