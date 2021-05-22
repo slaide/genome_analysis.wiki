@@ -11,8 +11,6 @@ To determine the quality, and other statistics, of those reads, I performed a qu
 
 The script for the FastQC run to determine initial read quality can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/qc_pre_trim.sh).
 
-??? results picture or similar
-
 The results showed that the quality of the metagenomic reads required no trimming, it was already in an acceptable range. The metatranscriptomic reads did require trimming, however.
 
 # Trimming
@@ -28,7 +26,6 @@ The reads from both metatranscriptome runs were trimmed using this software.
 QC was performed afterwards, with the same settings as used before, to check if the trimming had the desired effect, which it had.
 
 The script for the FastQC run to determine trimmed read quality can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/qc_post_trim.sh).
-??? pictures? dna qc will not be shown again here, since it was not trimmed because the quality was already sufficient
 
 # Questions
 
