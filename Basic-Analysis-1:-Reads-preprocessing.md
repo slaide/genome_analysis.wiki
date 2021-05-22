@@ -40,20 +40,23 @@ The script for the FastQC run to determine trimmed read quality can be found [he
 identified? \
 > Quality: see above (PHRED score in line 4 of each segment). For paired end reads the sequence name contains an identifier that represents this read being a forward/reverse read, represented by the number 1 or 2. The position varies by vendor, e.g. Illumina reads contain this number at the end of the sequence name, before the optional description, like this: `@SRR001666.1`.
 * How is the quality of your data? \
-> The quality of the metagenomic reads is great see [??????](invalid.link), contrary to the quality of the metatranscrimtomic reads, see [??????](invalid.link) (the linked files need to be viewed in a local copy of the repository since the html files are not self-contained)
+> The quality of the metagenomic reads is great see [this folder](https://github.com/slaide/genome_analysis/tree/master/qc_and_trim/dna_qc_fastqc_out), contrary to the quality of the metatranscrimtomic reads, see [this folder](https://github.com/slaide/genome_analysis/tree/master/qc_and_trim/rna_qc_fastqc_out). Both folders contain one html file per sample and read direction. There is no noticable difference between the files, so the quality description is given per folder, not per file. \
+> The sequence quality of the metagenome reads is good across all available data. The GC content is fine as well, contrary to the icon shown in the html files, and the sequence length as well. \
+> The metatranscriptome reads require some processing before further they will be used for further steps, because: the read quality is too low at the end of the sequences. I also expected some duplications of RNA sequences, since the transcriptome can contain multiple copies of the same RNA for higher expression levels of genes, though the most highly duplicated sequence is an Illumina adapter, which should not be the case.
 * What can generate the issues you observe in your data? Can these cause any
 problems during subsequent analyses? \
-> ???? great question. different problems caused by different things, e.g. repetitions in rna caused by expression levels (expected)
+> The lower quality of the reads can stem from multiple sources. The issue there is that a lower quality position has a higher likelihood of being identified as the wrong nucleotide, which can lead to many further issues down the pipeline (e.g. the also shown warning about per sequence base content, which is unreliable given the low quality positions). The adapter sequence content is a systemic problem with next generation sequencing, and one the major reasons trimming will be applied. These sequences are not part of the DNA that was actually contained in the organisms that were sequenced, and therefore need to be removed.
 
 ## Trimming
 
 - How many reads have been discarded after trimming? \
-> ???clarificiation, though: ~40% 
+> Only the metatranscriptome data will be trimmed, so: before trimming, there were (1304686+1213040)*2 reads. \
+> After trimming, there are (846970+710284)*2 left, so in total 1920944 reads (38%) have been discarded.
 - How can this affect your future analyses and results? \
-> this will not have a huge effect, but less reads (when ignoring quality) mean less data to work off of, so a lot of trimmed data means subsequent results are less clear, and can be prone to statistical errors.
+> This will not have a huge effect, but less reads (assuming quality is ignored as a factor) means less statistical power, and generally less data to base further assumptions on.
 - How is the quality of your data after trimming? \
-> great, see ???FILE (again, not self contained, requires view in local copy)
+> The metatranscriptomic reads now fulfill our requirements, see [this folder](https://github.com/slaide/genome_analysis/tree/master/qc_and_trim/trimmed_rna_fastqc_out). Per tile sequence quality is flagged as an issue in 1 of the 2 samples, but with all other metrics being very good nonetheless, this is not actually an issue here.
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
-> from my [Workflow ??? invalid link](link.invalid) section: \
+> from my [Workflow](https://github.com/slaide/genome_analysis/wiki/Workflow) section on trimming: \
 > "`LEADING:6 TRAILING:6` remove all bases with qc below 6, until first base has qc>6 (LEADING: start at beginning/left side of read, TRAILING: start at end/right side of read) \
 > `SLIDINGWINDOW:4:15` scan from 5' to 3' end, clip when average quality of window of size 15 falls below 4"
