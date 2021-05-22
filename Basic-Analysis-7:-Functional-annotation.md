@@ -9,6 +9,7 @@ same number of features as the authors? How do they differ?
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
 - How many genes are annotated as ‘hypothetical protein’? Why is that so? How
 would you tackle that problem?
+> ??? great question
 - How can you evaluate the quality of the obtained functional annotation?
 - How comparable are the results obtained from two different structural annotation
 softwares?
