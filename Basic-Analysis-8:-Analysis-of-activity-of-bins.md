@@ -39,7 +39,7 @@ fastq quality?
 
 - What is the distribution of the counts per gene? Are most genes expressed? How
 many counts would indicate that a gene is expressed?
-> The distribution of counts per gene can be seen in this graphic: [somegraphic ????](somelink). Most genes are not expressed at all, or only very little. I would argue that a count of at least 1 means that a gene is expressed, though in practice this might not be noticable. (A single protein per cell is very unlikely to have any effect on the cell)
+> The distribution of counts per gene can be seen in this graphic: ![](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/all_genes_expression_level.png). Most genes are not expressed at all, or only very little. I would argue that a count of at least 1 means that a gene is expressed, though in practice this might not be noticable. (A single protein per cell is very unlikely to have any effect on the cell)
 - In the metagenomics project, the data doesn’t offer enough statistical power for a
 differential expression analysis. Why not? What can you still tell from the data only
 from the read counts?
