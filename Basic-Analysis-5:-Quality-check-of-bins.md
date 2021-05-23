@@ -15,3 +15,5 @@ contamination of your genomes?
 - What is the difference between the estimates of “contamination” and
 “heterogeneity”?
 > Heterogeneity is estimated based on multi-copy marker pairs with a an amino acid (AA) identity above a certain threshold. Therefore contamination only takes the number of copies of marker genes into account, and heterogeneity is also influenced by AA identity, which can be used as a metric to estimate the source of the contamination (closely related/same or different species).
+
+For the remaining two questions on basic phylogenetic placement, see the next section [Basic Analysis 6](https://github.com/slaide/genome_analysis/wiki/Basic-analysis-6:-Basic-phylogenetic-placement-of-bins).
