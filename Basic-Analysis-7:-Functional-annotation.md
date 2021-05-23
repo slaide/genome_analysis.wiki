@@ -4,6 +4,7 @@ Functional annotation page
 
 - What types of features are detected by the software? Which ones are more reliable
 a priori?
+> The software searches for multiple features, and has found the following in the dataset: genes using BLAST+, CDS (protein coding sequences) using Prodigal, tRNA/tmRNA using Aragorn, rRNA using Barrnap, and CRISPR arrays using minced. ('found' means proposed features, though with sufficient likelihood)
 - How many features of each kind are detected in your contigs? Do you detect the
 same number of features as the authors? How do they differ?
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
