@@ -16,3 +16,4 @@ would you tackle that problem?
 - How can you evaluate the quality of the obtained functional annotation?
 - How comparable are the results obtained from two different structural annotation
 softwares?
+> This can again not easily be answered for the general case. The results depend heavily on the algorithm that is used, so two different softwares may produce very dis-/similar results. For well characterized sequences, the softwares will probably create rather similar results, though there are many factors that can influence this dis-/similarity alone. For previously little or not at all characterized sequences, the results will probably differ more greatly.
