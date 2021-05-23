@@ -20,17 +20,28 @@ relate to the type of sequencing data you are mapping?
 ## Post-Mapping Analysis (SAMTools)
 
 - What is the structure of a SAM file, and how does it relate to a BAM file?
+> A SAM file is essentially a tab-seperated file (tsv) containing sequences and information about their alignment to a reference. It contains an optional header section, and an alignment section. It can contain many different things, that are exhaustively explained in its [specification](https://samtools.github.io/hts-specs/SAMv1.pdf). Most importantly though, the alignment section contains multiple lines, each one containing a seperate sequence with the position in the reference it was aligned to.
+> BAM files contain the same information as SAM files, but in a binary representation (the specification is also contained in the SAM specification mentioned above). SAM files are human-readable, where all data is represented in text format, which uses a lot more resources than a binary representation, but can very easily be viewed by a human, e.g. with any text editor. BAM files take up a lot less space, and are easier for a program to extract the information from, and will therefore be a lot lighter on resources when being read from/written to/stored.
 - What is the structure of vcf and bcf files?
+> VCF (Variant Call Format) contains variant data for some sequence, e.g. SNPs. The file includes multiple lines, each containing information about one variation, and also lines with meta-information about the files' contents. \
+> BCV  (Binary variant Call Format) is to VCF essentially what BAM is to SAM: A binary representation of information that can also be contained in a VCF file, which makes it more efficient to store and use for computations, though unreadable to humans without prior conversion to VCF or similar.
 - How many SNPs and INDELs do you get?
+> I did not perform any operations that produced any data to answer this question.
 - How is the quality of those variants?
+> I did not perform any operations that produced any data to answer this question.
 - What is the difference between the variant quality, the mapping quality and the
 fastq quality?
-- How are these variantes distributed along the genome?
+> I did not perform any operations that produced any data to answer this question.
+- How are these variants distributed along the genome?
+> I did not perform any operations that produced any data to answer this question.
 
 ## Read Counting Questions (HTSeq)
 
 - What is the distribution of the counts per gene? Are most genes expressed? How
 many counts would indicate that a gene is expressed?
+> The distribution of counts per gene can be seen in this graphic: [somegraphic ????](somelink). Most genes are not expressed at all, or only very little. I would argue that a count of at least 1 means that a gene is expressed, though in practice this might not be noticable. (A single protein per cell is very unlikely to have any effect on the cell)
 - In the metagenomics project, the data doesn’t offer enough statistical power for a
 differential expression analysis. Why not? What can you still tell from the data only
 from the read counts?
+> We only have a single set of data available (the whole metagenome/-transcriptome), where we approximate data at basically every step, which probably makes it hard to prove a hypothesis, because the cumulative margin of error is so big. \
+> We can still infer useful data from the data, where noise is rather unlikely to be the only source: Some genes have an expression level far above that of other genes, which makes it unlikely that these genes actually have a far lower expression level in reality (or at least relative to the other genes). This also depends on the gene being hypothetical or already characterized though. For our goals here, highly expressed genes are likely to be related to the metabolism, which is exactly what we want to infer about the organism present in the samples. With sufficient information about the proteins they encode, we might be able to infer some parts of the metabolism that are relevant to us.
