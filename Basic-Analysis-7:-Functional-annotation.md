@@ -1,4 +1,10 @@
-Functional annotation page
+Functional annotation is used in preparation for the answer to the question the paper we are mostly trying to replicate originally asked: What are the metabolic roles of the organisms in the sampels taken from the dead zones of the gulf of mexico?
+
+To determine these roles, we need to determine the expression levels of their genes first. To do that, we also need to first determine which genes their genomes contain. For that purpose, we have assembled and binned the DNA reads already, so now we need to identify which regions of the genome are likely to contain which genes, or protein coding regions (CDS), which we can do using different approaches.
+
+One approach is the use a software called prokka. This software uses multiple algorithms to identify different features, like genes and CDS'. We used version 1.45 of this software, which was run using [this script](https://github.com/slaide/genome_analysis/blob/master/annotation/prokka.sh).
+
+The software produces multiple different files as output per bin, an example of which can be seen in [this folder](https://github.com/slaide/genome_analysis/tree/master/annotation/prokka_out/bin_2). Of those files, only the gff file is relevant to us, since it contains the genome annotation we required for further analysis. These files can contain a fasta section, which contains the nucleotide sequence of the bin, which will result in an error in software used in the next step. Therefore, I have stripped the gff file of this section, using [this script](https://github.com/slaide/genome_analysis/blob/master/annotation/remove_fasta_sequences_from_gff_files.sh).
 
 # Questions
 
