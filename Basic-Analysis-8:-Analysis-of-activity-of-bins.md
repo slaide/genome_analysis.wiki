@@ -1,6 +1,10 @@
-Analysis of activity of bins page
+To determine the metabolism of the organisms in each bin, we have estimated functional annotations for each bin. For parts of the genome, we have identified potential genes, and predicted related products/proteins. These alone do not suffice to estimate the metabolism, we need the expression levels of each gene as well. 
 
-this is about mapping rna to the genome (to proposed genes)
+Not all genes are expressed, expression levels vary during the cell cycle, and a higher expression level might not necessarily represent higher activity. These issues are not solved in this step though, but their solution includes determining the expression levels first and reasoning in further sections of this wiki. 
+
+We determined the expression levels using htseq 0.12.4. The relevant code can be found [here](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/analyze_expression.sh).
+
+While htseq did create an output that contained the number of reads mapping to each gene, the output file is not very clear on the details of each gene. Each line in the file contains the gene ID, as seen in the gff file mentioned in the last step. This ID is unique per file, but does not contain useful information about the gene it refers to. The relevant information can be found in the gff file, where each ID is mentioned in exactly one line, that also contains more information on that gene. [This script](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/expressions_stats.py) contains code to cross-reference the data, and includes further analysis steps based on the combined data.
 
 # Questions
 
