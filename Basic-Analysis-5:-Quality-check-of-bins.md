@@ -1,4 +1,10 @@
-Quality check of bins page
+Binning is very difficult for many reasons, and can therefore be the victim of many issues in the workflow. The results can vary drastically between programs, so performing a quality check to ensure no obvious mistakes is also very important.
+
+For the binning quality check, I have used CheckM 1.0.12. The relevant script can be found [here](https://github.com/slaide/genome_analysis/blob/master/binning_and_qc/binning_qc.sh).
+
+The software has, as specified in the script, calculated genome completeness, contamination and strain heterogeneity for each bin, based on a specific set of marker genes. To determine a fit set of marker genes, each bin was assigned an estimated taxonomic ID.
+
+For all subsequent steps, we have continued to use only those bins with completeness of at least 10%, and contamination of max. 10%, which are the following 17 bins: 18 10 21  3  7 16  5  9 24 13 20 14 22 17  4 15  2. The bin numbers are preserved for all subsequent steps.
 
 # Questions
 
