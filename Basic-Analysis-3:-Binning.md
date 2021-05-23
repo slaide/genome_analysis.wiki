@@ -1,6 +1,8 @@
 After the assembly, we now need to seperate the contigs into groups, each of which represent a different species. The metagenome we have used so far contained DNA of multiple organisms, of unknown but likely multiple species. There are multiple factors that can be used to determine which species a contig originated from, e.g. the GC content, or tetranucleotide frequencies.
 
-I used the program metabat to automatically sort the contigs into bins, based on the metrics built into the program. 
+I used the program metabat to automatically sort the contigs into bins, based on the metrics built into the program. The relevant script can be found [here](https://github.com/slaide/genome_analysis/blob/master/binning_and_qc/binning.sh).
+
+This resulted in 26 bins being formed. For more detailed metabat output see [this file](https://github.com/slaide/genome_analysis/blob/master/binning_and_qc/metabat.out).
 
 # Questions
 
