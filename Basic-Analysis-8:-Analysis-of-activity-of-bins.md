@@ -4,6 +4,7 @@ this is about mapping rna to the genome (to proposed genes)
 
 # Questions
 
+
 ## Mapping Questions
 
 - What percentage of your reads map back to your contigs? Why do you think that
@@ -11,6 +12,7 @@ is?
 - What potential issues can cause mRNA reads not to map properly to genes in the
 chromosome? Do you expect this to differ between prokaryotic and eukaryotic
 projects?
+> Mismatches in the sequences can be an issue, mainly with contigs based on consensus sequences. The intron/exon structure in eukaryots is one as well, which i have explained on section [?????]() (Introns/Exons do not exist in prokaryots).
 - What percentage of reads map to genes?
 - How many reads do not map to genes? What does that mean? How does that
 relate to the type of sequencing data you are mapping?
