@@ -14,6 +14,7 @@ a priori?
 - How many features of each kind are detected in your contigs? Do you detect the
 same number of features as the authors? How do they differ?
 > I found the following features a corresponding number of times, across all bins:
+
 |Feature name|occurences|
 |-----|------|
 | gene | 28353 |
@@ -21,7 +22,8 @@ same number of features as the authors? How do they differ?
 | tRNA | 463 |
 | tmRNA | 8 |
 | rRNA | 9 |
-| CRISPR | 1 | \
+| CRISPR | 1 |
+
 > The referenced paper found 140347 genes (of which for 17827 they did not find any signs of expression). This is a huge discrepancy that I can only attribute to the use of different algorithms and/or databases used for the functional annotation. Also, with the already mentioned difference in total genome length, there are some obvious differences between our assemblies that can also explain differences at this step.
 - Why is it more difficult to do the functional annotation in eukaryotic genomes?
 > Because eukaryotic genomes have an intron/exon structure: a gene sequence is either coding (exon) or non-coding (intron). Functional annotation requires mapping of RNA transcripts to the genome, and while these transcripts themselves are the result of DNA transcription, they are also heavily post-processed. Introns are cut (splicing) out of the RNA sequences before they are considered mRNA , and used to synthesize a protein. A gene can contain introns and exons, with very little indication on their segmentation, so an RNA read might be the result of the transcription of a genomic sequence that contains, from the RNA perspective, a gap, which makes alignment very hard, if not impossible. Also, alternative splicing means that the intron/exon structure can vary.
