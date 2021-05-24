@@ -12,7 +12,7 @@ While htseq did create an output that contained the number of reads mapping to e
 ## Mapping Questions
 
 - What percentage of your reads map back to your contigs? Why do you think that is?
-I did not perform this mapping step.
+> I did not perform this mapping step.
 - What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
 > Mismatches in the sequences can be an issue, mainly with contigs based on consensus sequences. The intron/exon structure in eukaryots is one as well, which I have explained in [section 7](https://github.com/slaide/genome_analysis/wiki/Basic-Analysis-7:-Functional-annotation) (Introns/Exons do not exist in prokaryots). I therefore expect a noticable difference between prokaryotic and eukaryotic projects.
 - What percentage of reads map to genes?
