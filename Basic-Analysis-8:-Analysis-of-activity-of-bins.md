@@ -6,6 +6,96 @@ We determined the expression levels using bwa 0.7.17 to map the mRNA reads to th
 
 While htseq did create an output that contained the number of reads mapping to each gene, the output file is not very clear on the details of each gene. Each line in the file contains the gene ID, as seen in the gff file mentioned in the last step. This ID is unique per file, but does not contain useful information about the gene it refers to. The relevant information can be found in the gff file, where each ID is mentioned in exactly one line, that also contains more information on that gene. [This script](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/expressions_stats.py) contains code to cross-reference the data, and includes further analysis steps based on the combined data.
 
+Below is a table containing the expression levels of the5 most highly expressed genes in each bin, including the RPKM value for of these genes:
+
+|Bin number|Expression level (reads mapped)|RPKM|Gene product name|
+|-----|------|-----|------|
+| 2 | 36 |    79158.46 | Elongation factor Tu |
+| 2 | 5 |    10278.25 | V-type ATP synthase beta chain |
+| 2 | 4 |     4979.68 | Lactate utilization protein A |
+| 2 | 3 |     8943.05 | Proline dehydrogenase 1 |
+| 2 | 3 |     3653.12 | Membrane protein YdfJ |
+| 3 | 94 |     6761.93 | Isocitrate dehydrogenase [NADP] |
+| 3 | 71 |     6714.58 | NAD(P)H-quinone oxidoreductase subunit 2%2C chloroplastic |
+| 3 | 50 |    15313.73 | Putative peroxiredoxin bcp |
+| 3 | 44 |    21862.13 | Glutaredoxin 4 |
+| 3 | 40 |     1894.22 | Ubiquinone biosynthesis O-methyltransferase%2C mitochondrial |
+| 4 | 85 |    69434.29 | Elongation factor Tu |
+| 4 | 35 |    16520.54 | Elongation factor G |
+| 4 | 33 |    57716.52 | C-phycoerythrin class 1 subunit beta |
+| 4 | 33 |    22841.88 | Ribulose bisphosphate carboxylase large chain 2 |
+| 4 | 24 |    73457.39 | 30S ribosomal protein S10 |
+| 5 | 57 |    95848.74 | Elongation factor Tu |
+| 5 | 23 |    21965.64 | Elongation factor G |
+| 5 | 21 |    25605.48 | 60 kDa chaperonin 1 |
+| 5 | 10 |    18245.05 | Inositol-3-phosphate synthase |
+| 5 | 9 |    17629.12 | acetoacetate decarboxylase |
+| 7 | 157 |    37171.66 | DNA repair protein RadA |
+| 7 | 58 |     9751.02 | Chaperone protein DnaK |
+| 7 | 44 |     5878.34 | Lon protease 2 |
+| 7 | 42 |     4872.89 | Vitamin B12 transporter BtuB |
+| 7 | 33 |     5453.47 | Acetyl-coenzyme A synthetase |
+| 9 | 242 |   169299.67 | Small heat shock protein IbpA |
+| 9 | 201 |    43841.00 | cytosol aminopeptidase |
+| 9 | 82 |    13755.83 | Chaperone protein DnaK |
+| 9 | 72 |    80381.63 | 10 kDa chaperonin 1 |
+| 9 | 58 |    11249.27 | 60 kDa chaperonin |
+| 10 | 22 |    19997.73 | 60 kDa chaperonin 1 |
+| 10 | 17 |    20943.10 | Elongation factor Tu |
+| 10 | 9 |     3537.51 | DNA-directed RNA polymerase subunit beta |
+| 10 | 8 |     6890.29 | 60 kDa chaperonin 1 |
+| 10 | 7 |     2194.34 | Ferredoxin-dependent glutamate synthase 1 |
+| 13 | 165 |    23025.08 | Chaperone protein DnaK |
+| 13 | 98 |   134851.75 | 50S ribosomal protein L35 |
+| 13 | 95 |    10479.50 | Lon protease 2 |
+| 13 | 77 |     4819.52 | DNA-directed RNA polymerase subunit beta' |
+| 13 | 63 |    10292.50 | 60 kDa chaperonin |
+| 14 | 40 |    26256.01 | Elongation factor Tu |
+| 14 | 33 |    12364.51 | Elongation factor G |
+| 14 | 22 |     9297.29 | 3-methylmercaptopropionyl-CoA dehydrogenase |
+| 14 | 21 |    10045.69 | 60 kDa chaperonin 2 |
+| 14 | 19 |     6554.46 | Bifunctional (p)ppGpp synthase/hydrolase RelA |
+| 15 | 25 |    44303.54 | Glutamate-1-semialdehyde 2%2C1-aminomutase |
+| 15 | 15 |    16499.73 | Tol-Pal system protein TolB |
+| 15 | 15 |    25678.12 | Type II secretion system protein E |
+| 15 | 11 |    41088.01 | 50S ribosomal protein L5 |
+| 15 | 10 |    13483.19 | RNA polymerase sigma factor SigA |
+| 16 | 202 |    51082.60 | Polyribonucleotide nucleotidyltransferase |
+| 16 | 36 |    18466.46 | Multidrug resistance protein MdtA |
+| 16 | 28 |     6576.54 | Alanine--tRNA ligase |
+| 16 | 13 |     7713.21 | GDP-mannose 4%2C6-dehydratase |
+| 16 | 12 |     1726.13 | DNA-directed RNA polymerase subunit beta' |
+| 17 | 630 |   107533.03 | 1%2C5-anhydro-D-fructose reductase |
+| 17 | 353 |   165026.14 | Spore protein SP21 |
+| 17 | 212 |    26883.02 | Glutamine synthetase |
+| 17 | 83 |    21569.28 | Modulator of FtsH protease YccA |
+| 17 | 76 |    11349.36 | Elongation factor Tu |
+| 18 | 105 |    44172.86 | A-type flagellin |
+| 18 | 85 |    25573.22 | 60 kDa chaperonin |
+| 18 | 61 |    27868.06 | Alpha-keto acid-binding periplasmic protein TakP |
+| 18 | 39 |    13682.26 | 3-hydroxylaminophenol mutase |
+| 18 | 21 |     6736.29 | ATP synthase subunit alpha |
+| 20 | 36 |    38683.72 | Elongation factor Tu |
+| 20 | 19 |    14712.74 | 60 kDa chaperonin 1 |
+| 20 | 11 |     3589.36 | DNA-directed RNA polymerase subunit beta' |
+| 20 | 11 |     3885.32 | DNA-directed RNA polymerase subunit beta |
+| 20 | 9 |    22104.98 | Translation initiation factor IF-3 |
+| 21 | 89 |    10833.21 | Phenylalanine--tRNA ligase beta subunit |
+| 21 | 46 |    29792.13 | Endoribonuclease YbeY |
+| 21 | 33 |     3816.84 | ATP-dependent Clp protease ATP-binding subunit ClpC1 |
+| 21 | 29 |     2126.62 | DNA-directed RNA polymerase subunit beta' |
+| 21 | 24 |     5918.92 | Elongation factor Tu |
+| 22 | 68 |    84985.02 | 60 kDa chaperonin |
+| 22 | 14 |    13955.06 | Dipeptidyl-peptidase 5 |
+| 22 | 10 |    15638.90 | Adenosylhomocysteinase |
+| 22 | 9 |    13314.48 | Glycosyl hydrolase family 109 protein 1 |
+| 22 | 8 |     7683.40 | Putative K(+)-stimulated pyrophosphate-energized sodium pump |
+| 24 | 138 |    15854.36 | Chaperone protein DnaK |
+| 24 | 121 |    20564.81 | Elongation factor Tu |
+| 24 | 55 |     3253.67 | DNA-directed RNA polymerase subunit beta |
+| 24 | 50 |     3519.29 | DNA-directed RNA polymerase subunit beta' |
+| 24 | 34 |     6543.57 | 3-ketoacyl-CoA thiolase |
+
 # Questions
 
 
