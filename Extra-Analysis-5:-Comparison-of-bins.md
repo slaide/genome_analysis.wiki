@@ -36,10 +36,29 @@ Some genes have a significantly higher copy number, which are referenced further
 
 ## Genes with highest copy numbers
 
-According to the analysis above, some genes have a significantly higher copy number than others, with all genes with a copy number of at least 5 being listed below:
+According to the analysis above, some genes have a significantly higher copy number than others, with all genes with a copy number of at least 5 being listed in a table below. Some bins are absent in the list because they do not contain genes with a copy number above 5.
 
 |Bin Number|Copy number|Gene Product name|
 |---|----|---|
+| 3 | 28 | Sensor histidine kinase RcsC |
+| 3 | 12 | Beta-barrel assembly-enhancing protease |
+| 3 | 10 | putative protein |
+| 3 | 10 | Hercynine oxygenase |
+| 3 | 9 | Adaptive-response sensory-kinase SasA |
+| 3 | 9 | Photosystem I assembly protein Ycf3 |
+| 3 | 8 | GTP 3'%2C8-cyclase |
+| 3 | 7 | Regulator of RpoS |
+| 3 | 7 | D-inositol-3-phosphate glycosyltransferase |
+| 3 | 7 | Chaperone protein DnaJ |
+| 3 | 7 | 2-methoxy-6-polyprenyl-1%2C4-benzoquinol methylase%2C mitochondrial |
+| 3 | 6 | Chaperone SurA |
+| 3 | 6 | Polyamine aminopropyltransferase |
+| 3 | 6 | Ubiquinone biosynthesis O-methyltransferase%2C mitochondrial |
+| 3 | 6 | Cell division coordinator CpoB |
+| 3 | 6 | Anaerobic nitric oxide reductase transcription regulator NorR |
+| 7 | 10 | Vitamin B12 transporter BtuB |
+| 7 | 6 | Thiol-disulfide oxidoreductase ResA |
+| 7 | 6 | Cell division coordinator CpoB |
 | 10 | 16 | Serine/threonine-protein kinase PknD |
 | 10 | 14 | Inositol 2-dehydrogenase/D-chiro-inositol 3-dehydrogenase |
 | 10 | 12 | Outer membrane protein assembly factor BamB |
@@ -81,22 +100,3 @@ According to the analysis above, some genes have a significantly higher copy num
 | 21 | 6 | Acetyl-CoA:oxalate CoA-transferase |
 | 22 | 6 | putative protein |
 | 24 | 6 | Vitamin B12 import ATP-binding protein BtuD |
-| 3 | 28 | Sensor histidine kinase RcsC |
-| 3 | 12 | Beta-barrel assembly-enhancing protease |
-| 3 | 10 | putative protein |
-| 3 | 10 | Hercynine oxygenase |
-| 3 | 9 | Adaptive-response sensory-kinase SasA |
-| 3 | 9 | Photosystem I assembly protein Ycf3 |
-| 3 | 8 | GTP 3'%2C8-cyclase |
-| 3 | 7 | Regulator of RpoS |
-| 3 | 7 | D-inositol-3-phosphate glycosyltransferase |
-| 3 | 7 | Chaperone protein DnaJ |
-| 3 | 7 | 2-methoxy-6-polyprenyl-1%2C4-benzoquinol methylase%2C mitochondrial |
-| 3 | 6 | Chaperone SurA |
-| 3 | 6 | Polyamine aminopropyltransferase |
-| 3 | 6 | Ubiquinone biosynthesis O-methyltransferase%2C mitochondrial |
-| 3 | 6 | Cell division coordinator CpoB |
-| 3 | 6 | Anaerobic nitric oxide reductase transcription regulator NorR |
-| 7 | 10 | Vitamin B12 transporter BtuB |
-| 7 | 6 | Thiol-disulfide oxidoreductase ResA |
-| 7 | 6 | Cell division coordinator CpoB |
