@@ -36,28 +36,95 @@ Some genes have a significantly higher copy number, which are referenced further
 
 ## Genes with highest copy numbers
 
-According to the analysis above, some genes have a significantly higher copy number than others, with all genes with a copy number of at least 5 being listed in a table below. Some bins are absent in the list because they do not contain genes with a copy number above 5.
+According to the analysis above, some genes have a significantly higher copy number than others, with the 5 most highly expressed genes per bin being listed in the table below.
 
 |Bin Number|Copy number|Gene Product name|
 |---|----|---|
-| 3 | 28 | Sensor histidine kinase RcsC |
-| 3 | 12 | Beta-barrel assembly-enhancing protease |
-| 3 | 10 | Hercynine oxygenase |
-| 3 | 9 | Adaptive-response sensory-kinase SasA |
-| 3 | 9 | Photosystem I assembly protein Ycf3 |
-| 3 | 8 | GTP 3'%2C8-cyclase |
-| 3 | 7 | Regulator of RpoS |
-| 3 | 7 | D-inositol-3-phosphate glycosyltransferase |
-| 3 | 7 | Chaperone protein DnaJ |
-| 3 | 7 | 2-methoxy-6-polyprenyl-1%2C4-benzoquinol methylase%2C mitochondrial |
-| 3 | 6 | Chaperone SurA |
-| 3 | 6 | Polyamine aminopropyltransferase |
-| 3 | 6 | Ubiquinone biosynthesis O-methyltransferase%2C mitochondrial |
-| 3 | 6 | Cell division coordinator CpoB |
-| 3 | 6 | Anaerobic nitric oxide reductase transcription regulator NorR |
-| 7 | 10 | Vitamin B12 transporter BtuB |
-| 7 | 6 | Thiol-disulfide oxidoreductase ResA |
-| 7 | 6 | Cell division coordinator CpoB |
+| 2 | 36 | Elongation factor Tu |
+| 2 | 5 | V-type ATP synthase beta chain |
+| 2 | 4 | Lactate utilization protein A |
+| 2 | 3 | Proline dehydrogenase 1 |
+| 2 | 3 | Membrane protein YdfJ |
+| 3 | 94 | Isocitrate dehydrogenase [NADP] |
+| 3 | 71 | NAD(P)H-quinone oxidoreductase subunit 2%2C chloroplastic |
+| 3 | 50 | Putative peroxiredoxin bcp |
+| 3 | 44 | Glutaredoxin 4 |
+| 3 | 40 | Ubiquinone biosynthesis O-methyltransferase%2C mitochondrial |
+| 4 | 85 | Elongation factor Tu |
+| 4 | 35 | Elongation factor G |
+| 4 | 33 | C-phycoerythrin class 1 subunit beta |
+| 4 | 33 | Ribulose bisphosphate carboxylase large chain 2 |
+| 4 | 24 | 30S ribosomal protein S10 |
+| 5 | 57 | Elongation factor Tu |
+| 5 | 23 | Elongation factor G |
+| 5 | 21 | 60 kDa chaperonin 1 |
+| 5 | 10 | Inositol-3-phosphate synthase |
+| 5 | 9 | acetoacetate decarboxylase |
+| 7 | 157 | DNA repair protein RadA |
+| 7 | 58 | Chaperone protein DnaK |
+| 7 | 44 | Lon protease 2 |
+| 7 | 42 | Vitamin B12 transporter BtuB |
+| 7 | 33 | Acetyl-coenzyme A synthetase |
+| 9 | 242 | Small heat shock protein IbpA |
+| 9 | 201 | cytosol aminopeptidase |
+| 9 | 82 | Chaperone protein DnaK |
+| 9 | 72 | 10 kDa chaperonin 1 |
+| 9 | 58 | 60 kDa chaperonin |
+| 10 | 22 | 60 kDa chaperonin 1 |
+| 10 | 17 | Elongation factor Tu |
+| 10 | 9 | DNA-directed RNA polymerase subunit beta |
+| 10 | 8 | 60 kDa chaperonin 1 |
+| 10 | 7 | Ferredoxin-dependent glutamate synthase 1 |
+| 13 | 165 | Chaperone protein DnaK |
+| 13 | 98 | 50S ribosomal protein L35 |
+| 13 | 95 | Lon protease 2 |
+| 13 | 77 | DNA-directed RNA polymerase subunit beta' |
+| 13 | 63 | 60 kDa chaperonin |
+| 14 | 40 | Elongation factor Tu |
+| 14 | 33 | Elongation factor G |
+| 14 | 22 | 3-methylmercaptopropionyl-CoA dehydrogenase |
+| 14 | 21 | 60 kDa chaperonin 2 |
+| 14 | 19 | Bifunctional (p)ppGpp synthase/hydrolase RelA |
+| 15 | 25 | Glutamate-1-semialdehyde 2%2C1-aminomutase |
+| 15 | 15 | Tol-Pal system protein TolB |
+| 15 | 15 | Type II secretion system protein E |
+| 15 | 11 | 50S ribosomal protein L5 |
+| 15 | 10 | RNA polymerase sigma factor SigA |
+| 16 | 202 | Polyribonucleotide nucleotidyltransferase |
+| 16 | 36 | Multidrug resistance protein MdtA |
+| 16 | 28 | Alanine--tRNA ligase |
+| 16 | 13 | GDP-mannose 4%2C6-dehydratase |
+| 16 | 12 | DNA-directed RNA polymerase subunit beta' |
+| 17 | 630 | 1%2C5-anhydro-D-fructose reductase |
+| 17 | 353 | Spore protein SP21 |
+| 17 | 212 | Glutamine synthetase |
+| 17 | 83 | Modulator of FtsH protease YccA |
+| 17 | 76 | Elongation factor Tu |
+| 18 | 105 | A-type flagellin |
+| 18 | 85 | 60 kDa chaperonin |
+| 18 | 61 | Alpha-keto acid-binding periplasmic protein TakP |
+| 18 | 39 | 3-hydroxylaminophenol mutase |
+| 18 | 21 | ATP synthase subunit alpha |
+| 20 | 36 | Elongation factor Tu |
+| 20 | 19 | 60 kDa chaperonin 1 |
+| 20 | 11 | DNA-directed RNA polymerase subunit beta' |
+| 20 | 11 | DNA-directed RNA polymerase subunit beta |
+| 20 | 9 | Translation initiation factor IF-3 |
+| 21 | 89 | Phenylalanine--tRNA ligase beta subunit |
+| 21 | 46 | Endoribonuclease YbeY |
+| 21 | 33 | ATP-dependent Clp protease ATP-binding subunit ClpC1 |
+| 21 | 29 | DNA-directed RNA polymerase subunit beta' |
+| 21 | 24 | Elongation factor Tu |
+| 22 | 68 | 60 kDa chaperonin |
+| 22 | 14 | Dipeptidyl-peptidase 5 |
+| 22 | 10 | Adenosylhomocysteinase |
+| 22 | 9 | Glycosyl hydrolase family 109 protein 1 |
+| 22 | 8 | Putative K(+)-stimulated pyrophosphate-energized sodium pump |
+| 24 | 138 | Chaperone protein DnaK |
+| 24 | 121 | Elongation factor Tu |
+| 24 | 55 | DNA-directed RNA polymerase subunit beta |
+| 24 | 50 | DNA-directed RNA polymerase subunit beta' |
+| 24 | 34 | 3-ketoacyl-CoA thiolase |
 | 10 | 16 | Serine/threonine-protein kinase PknD |
 | 10 | 14 | Inositol 2-dehydrogenase/D-chiro-inositol 3-dehydrogenase |
 | 10 | 12 | Outer membrane protein assembly factor BamB |
