@@ -46,12 +46,12 @@ problems during subsequent analyses? \
 
 ## Trimming
 
-- How many reads have been discarded after trimming? \
+- How many reads have been discarded after trimming?
 > Only the metatranscriptome data will be trimmed, so: before trimming, there were (1304686+1213040)*2 reads. \
 > After trimming, there are (846970+710284)*2 left, so in total 1920944 reads (38%) have been discarded.
-- How can this affect your future analyses and results? \
+- How can this affect your future analyses and results?
 > This will not have a huge effect, but less reads (assuming quality is ignored as a factor) means less statistical power, and generally less data to base further assumptions on.
-- How is the quality of your data after trimming? \
+- How is the quality of your data after trimming?
 > The metatranscriptomic reads now fulfill our requirements, see [this folder](https://github.com/slaide/genome_analysis/tree/master/qc_and_trim/trimmed_rna_fastqc_out). Per tile sequence quality is flagged as an issue in 1 of the 2 samples, but with all other metrics being very good nonetheless, this is not actually an issue here.
 - What do the LEADING, TRAILING and SLIDINGWINDOW options do?
 > from my [Workflow](https://github.com/slaide/genome_analysis/wiki/Workflow) section on trimming: \
