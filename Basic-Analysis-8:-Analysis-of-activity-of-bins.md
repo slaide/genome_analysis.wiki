@@ -11,16 +11,16 @@ While htseq did create an output that contained the number of reads mapping to e
 
 ## Mapping Questions
 
-- What percentage of your reads map back to your contigs? Why do you think that
-is?
-- What potential issues can cause mRNA reads not to map properly to genes in the
-chromosome? Do you expect this to differ between prokaryotic and eukaryotic
-projects?
-> Mismatches in the sequences can be an issue, mainly with contigs based on consensus sequences. The intron/exon structure in eukaryots is one as well, which I have explained in [section 7](https://github.com/slaide/genome_analysis/wiki/Basic-Analysis-7:-Functional-annotation) (Introns/Exons do not exist in prokaryots).
+- What percentage of your reads map back to your contigs? Why do you think that is?
+I did not perform this mapping step.
+- What potential issues can cause mRNA reads not to map properly to genes in the chromosome? Do you expect this to differ between prokaryotic and eukaryotic projects?
+> Mismatches in the sequences can be an issue, mainly with contigs based on consensus sequences. The intron/exon structure in eukaryots is one as well, which I have explained in [section 7](https://github.com/slaide/genome_analysis/wiki/Basic-Analysis-7:-Functional-annotation) (Introns/Exons do not exist in prokaryots). I therefore expect a noticable difference between prokaryotic and eukaryotic projects.
 - What percentage of reads map to genes?
-- How many reads do not map to genes? What does that mean? How does that
-relate to the type of sequencing data you are mapping?
+> There are 1557254 mRNA alignment pairs that could be aligned to genes. The actual number of aligned reads is different for each bin, though the fraction is very low for all bins: 0.038%-2.4%.
+- How many reads do not map to genes? What does that mean? How does that relate to the type of sequencing data you are mapping?
+> This number is again different for all bins, and can be inferred from the results related to the prior question. What that means is hard to say, though mainly prior steps will probably need to be re-run with some changes. In the paper, they omitted a bin from further analysis after it showed only 4588 transcriptomic reads mapping to the genome, with all other bins reaching over 100k reads mapped, though they have also not given any explanations on why this might have been the case. I am not sure what relation to the mapped data is referred to here. In bacteria I would have expected this fraction to be higher, though experience would probably be the best reference here which I simply do not have access to, to find a sophisticated explanation.
 - What do you interpret from your read coverage differences across the genome?
+> I did not look at read coverage across differences across the genome of each bin.
 - Do you see big differences between replicates?
 > We do not have any replicates to answer this question.
 
