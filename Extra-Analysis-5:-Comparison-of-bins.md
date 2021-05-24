@@ -96,6 +96,7 @@ According to the analysis above, some genes have a significantly higher copy num
 There is no known (annotated, but not as generic 'hypothetical' protein) protein expressed in all 17 bins. Here is a small overview of proteins expressed in at least 13 bins though, which might be an indicator of possibly shared metabolic roles (i have not done that analysis, so this is all i can say about that):
 
 |Number of bins expressing this protein|Protein name|
+|-----|------|
 | 16 | 3-oxoacyl-[acyl-carrier-protein] reductase FabG |
 | 16 | Vitamin B12 import ATP-binding protein BtuD |
 | 15 | CTP synthase |
