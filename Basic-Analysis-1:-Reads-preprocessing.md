@@ -7,7 +7,7 @@ More data on these runs is available here, with an example of one run given: htt
 
 # Pre-Trim QC
 
-To determine the quality, and other statistics, of those reads, I performed a quality control (qc) step first. I used FastQC v0.11.9 for this (https://www.bioinformatics.babraham.ac.uk/projects/fastqc/).
+To determine the quality, and other statistics, of those reads, I performed a quality control (qc) step first. I used FastQC v0.11.9 for this.
 
 The script for the FastQC run to determine initial read quality can be found [here](https://github.com/slaide/genome_analysis/blob/master/qc_and_trim/qc_pre_trim.sh).
 
