@@ -6,6 +6,8 @@ The software has made some estimations that are indeed a lot more precise, thoug
 
 There are 4 placements made with [high confidence](https://github.com/slaide/genome_analysis/blob/master/phylogeny/output/prokka_bins_faa/imputed_conf_high-conf.txt), 1 with [medium confidence](https://github.com/slaide/genome_analysis/blob/master/phylogeny/output/prokka_bins_faa/imputed_conf_medium-conf.txt), and 5 with [low confidence](https://github.com/slaide/genome_analysis/blob/master/phylogeny/output/prokka_bins_faa/imputed_conf_low_conf.txt). Also, 7 out of the 17 bins remaining at this step have not been assigned any taxonomic ID by phylophlan, see [this file](https://github.com/slaide/genome_analysis/blob/master/phylogeny/output/prokka_bins_faa/incomplete_conf_high-conf.txt).
 
+This might be another indication that the binning did not work great as well.
+
 # Questions
 
 - How precise are the taxonomic ID’s you got?
