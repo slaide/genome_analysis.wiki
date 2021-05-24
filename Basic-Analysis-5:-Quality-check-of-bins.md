@@ -6,6 +6,8 @@ The software has, as specified in the script, calculated genome completeness, co
 
 For all subsequent steps, we have continued to use only those bins with completeness of at least 10%, and contamination of max. 10%, which are the following 17 bins: 18 10 21  3  7 16  5  9 24 13 20 14 22 17  4 15  2. The bin numbers are preserved for all subsequent steps.
 
+The paper mentions that their binning step formed 76 bins, which can mean many things so it is hard to make any assumptions about either data/workflow at this point.
+
 # Questions (1/2)
 
 - How does CheckM estimate completeness of your genomes? And the
