@@ -22,7 +22,7 @@ Differences between bins are useful for future reference, and inference of addit
 
 For this purpose, I present different comparisons between the bins below.
 
-The script containing all of these analysis can be found [here](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/expressions_stats.py).
+The script containing all of these analysis can be found [here](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/expressions_stats.py). Unless otherwise stated, these anlysis ignore gene products labeled as 'hypothetical protein' or 'putative protein', though more specific products, such as 'Putative coenzyme F420-dependent oxidoreductase are kept.
 
 ## Copy numbers distribution of genes per bin
 
@@ -42,7 +42,6 @@ According to the analysis above, some genes have a significantly higher copy num
 |---|----|---|
 | 3 | 28 | Sensor histidine kinase RcsC |
 | 3 | 12 | Beta-barrel assembly-enhancing protease |
-| 3 | 10 | putative protein |
 | 3 | 10 | Hercynine oxygenase |
 | 3 | 9 | Adaptive-response sensory-kinase SasA |
 | 3 | 9 | Photosystem I assembly protein Ycf3 |
@@ -63,32 +62,26 @@ According to the analysis above, some genes have a significantly higher copy num
 | 10 | 14 | Inositol 2-dehydrogenase/D-chiro-inositol 3-dehydrogenase |
 | 10 | 12 | Outer membrane protein assembly factor BamB |
 | 10 | 8 | Vitamin B12 import ATP-binding protein BtuD |
-| 10 | 8 | putative protein |
 | 10 | 8 | N-acetylgalactosamine-6-O-sulfatase |
 | 10 | 6 | D-inositol-3-phosphate glycosyltransferase |
 | 10 | 6 | Adaptive-response sensory-kinase SasA |
 | 10 | 6 | Protein-glutamate methylesterase/protein-glutamine glutaminase |
 | 13 | 7 | Cell division coordinator CpoB |
 | 13 | 6 | Tol-Pal system protein TolB |
-| 14 | 24 | putative protein |
 | 15 | 13 | Outer membrane protein assembly factor BamB |
 | 15 | 7 | Inositol 2-dehydrogenase/D-chiro-inositol 3-dehydrogenase |
-| 15 | 6 | putative protein |
 | 16 | 9 | Adaptive-response sensory-kinase SasA |
 | 16 | 8 | Vitamin B12 transporter BtuB |
 | 18 | 9 | Adaptive-response sensory-kinase SasA |
-| 18 | 8 | putative protein |
 | 18 | 7 | D-inositol-3-phosphate glycosyltransferase |
 | 18 | 6 | Sensor histidine kinase RcsC |
 | 18 | 6 | Multidrug resistance protein MdtA |
-| 20 | 21 | putative protein |
 | 20 | 10 | F420-dependent glucose-6-phosphate dehydrogenase |
 | 20 | 7 | Formyl-CoA:oxalate CoA-transferase |
 | 20 | 6 | 2-succinyl-6-hydroxy-2%2C4-cyclohexadiene-1-carboxylate synthase |
 | 20 | 6 | Long-chain-fatty-acid--CoA ligase |
 | 20 | 6 | Methylmalonyl-CoA carboxyltransferase 12S subunit |
 | 20 | 6 | Alkanal monooxygenase alpha chain |
-| 21 | 24 | putative protein |
 | 21 | 14 | F420-dependent glucose-6-phosphate dehydrogenase |
 | 21 | 8 | putative oxidoreductase |
 | 21 | 8 | 3-oxoacyl-[acyl-carrier-protein] reductase FabG |
@@ -98,5 +91,4 @@ According to the analysis above, some genes have a significantly higher copy num
 | 21 | 6 | Carnitine monooxygenase oxygenase subunit |
 | 21 | 6 | Putative coenzyme F420-dependent oxidoreductase |
 | 21 | 6 | Acetyl-CoA:oxalate CoA-transferase |
-| 22 | 6 | putative protein |
 | 24 | 6 | Vitamin B12 import ATP-binding protein BtuD |
