@@ -25,11 +25,9 @@ benefits of choosing a small kmer? And a big k-mer? \
 > There is no k value that is guaranteed to produce good results, so I used the same values the paper, which we are supposed to replicate, use as well. (k=65,75,85,95,105) \
 > A smaller k can lead to better results because a larger number of overlapping regions can be found. The biggest downside is related to its advantage: More matches means more sequence matches to be extended etc., which can lead to massive increases in required cpu hours. \
 > The dis-/advantages of big k values are the inverse of the points mentioned for small k values: smaller overlapping regions will be missed, which also means that less cpu hours are required.
-* Some assemblers can include a read-correction step before doing the assembly.
-What is this step doing?
-> ???? many things possible here
-* How different do different assemblers perform for the same data? \
-> ???? The result depends on the algorithm implemented in the assembler, so there is no general answer. For similar settings the assemblers should produce similar results, but there is no general proof to verify this assumption, and it is also heavily dependent on the assembler.
-* Can you see any other letter appart from AGTC in your assembly? If so, what are
-those?
+* Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+> Generally, it replaces some nucleotides within the reads with other ones, depending on some assumptions. The more specific mechanisms depend highly on the algorithm that is used, of which there are many, with drastic differences. One example would be the replacement of nucleotides based on expected k-mer frequencies.
+* How different do different assemblers perform for the same data?
+> The result depends on the algorithm implemented in the assembler, so there is no general answer. For similar settings the assemblers should produce similar results, but this is probably impossible to verify for all cases.
+* Can you see any other letter appart from AGTC in your assembly? If so, what are those?
 > I cannot see any other letters. See [this script](https://github.com/slaide/genome_analysis/blob/master/assembly_and_qc/check_nucleotide_letters.py) that was used to answer this question.
