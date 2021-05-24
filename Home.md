@@ -15,10 +15,10 @@ Basic analyses:
 * [Analysis of activity of different bins](https://github.com/slaide/genome_analysis/wiki/Basic-Analysis-8:-Analysis-of-activity-of-bins)
 
 Extra analyses:
-* Abundance of different organisms/bins.
-* [Refine taxonomic ID of assembled genomes](https://github.com/slaide/genome_analysis/wiki/Extra-Analysis-2:-Refine-taxonomic-ID-of-assembled-genomes). TODO writing
+* Abundance of different organisms/bins
+* [Refine taxonomic ID of assembled genomes](https://github.com/slaide/genome_analysis/wiki/Extra-Analysis-2:-Refine-taxonomic-ID-of-assembled-genomes)
 * Metabolic pathway reconstructions for chosen bins
-* Analysis of expression data of chosen gene groups (i.e.: respiratory genes , genes involved in carbohydrate metabolism, etc).
+* Analysis of expression data of chosen gene groups (i.e.: respiratory genes , genes involved in carbohydrate metabolism, etc)
 * [Comparisons across bins (pathways, expression certaingenes groups, etc)](https://github.com/slaide/genome_analysis/wiki/Extra-Analysis-5:-Comparison-of-bins)
 * Comparative genomics of bins
 * Ortholog gene clustering of bins
