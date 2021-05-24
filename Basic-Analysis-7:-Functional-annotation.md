@@ -15,7 +15,7 @@ a priori?
 same number of features as the authors? How do they differ?
 > I found the following features a corresponding number of times, across all bins:
 
-|Feature name|occurences|
+|Feature type|occurences|
 |-----|------|
 | gene | 28353 |
 | CDS | 27873 |
