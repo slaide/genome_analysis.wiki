@@ -6,7 +6,7 @@ We determined the expression levels using bwa 0.7.17 to map the mRNA reads to th
 
 While htseq did create an output that contained the number of reads mapping to each gene, the output file is not very clear on the details of each gene. Each line in the file contains the gene ID, as seen in the gff file mentioned in the last step. This ID is unique per file, but does not contain useful information about the gene it refers to. The relevant information can be found in the gff file, where each ID is mentioned in exactly one line, that also contains more information on that gene. [This script](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/expressions_stats.py) contains code to cross-reference the data, and includes further analysis steps based on the combined data.
 
-Below is a table containing the expression levels of the5 most highly expressed genes in each bin, including the RPKM value for of these genes:
+Below is a table containing the expression levels of the 5 most highly expressed genes in each bin, including the RPKM value for of these genes (excluding genes encoding hypothetical proteins):
 
 |Bin number|Expression level (reads mapped)|RPKM|Gene product name|
 |-----|------|-----|------|
