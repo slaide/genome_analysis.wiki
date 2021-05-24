@@ -18,7 +18,26 @@ Some genes have a significantly higher copy number, which are referenced further
 
 According to the analysis above, some genes have a significantly higher copy number than others, with all genes with a copy number of at least 5 being listed below:
 
-```
+Differences between bins are useful for future reference, and inference of additional hypothesis that are not in scope of the current work.
+
+For this purpose, I present different comparisons between the bins below.
+
+The script containing all of these analysis can be found [here](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/expressions_stats.py).
+
+## Copy numbers distribution of genes per bin
+
+Each gene has a copy number of 1, or above, which represents the number of copies of homologous genes in the same genome. These genes can have (slightly) different names, so they are identified by their gene product. Gene and gene product annotations have been made in a previous step, see [Functional Annotation](https://github.com/slaide/genome_analysis/wiki/Basic-Analysis-7:-Functional-annotation).
+
+The distribution of copy numbers can be seen in the graph below.
+![](https://github.com/slaide/genome_analysis/blob/master/expression_analysis/gene%20copy%20number%20histogram.png).
+According to the graph, most genes have a copy number of 1, so they are only present in the genome exactly once. Another big fraction of genes are present twice in the genome, with only a minor fraction of genes having a copy number above 2.
+
+Some genes have a significantly higher copy number, which are referenced further down.
+
+## Genes with highest copy numbers
+
+According to the analysis above, some genes have a significantly higher copy number than others, with all genes with a copy number of at least 5 being listed below:
+
 |Bin Number|Copy number|Gene Product name|
 |---|----|---|
 | 10 | 16 | Serine/threonine-protein kinase PknD |
@@ -81,4 +100,3 @@ According to the analysis above, some genes have a significantly higher copy num
 | 7 | 10 | Vitamin B12 transporter BtuB |
 | 7 | 6 | Thiol-disulfide oxidoreductase ResA |
 | 7 | 6 | Cell division coordinator CpoB |
-```
