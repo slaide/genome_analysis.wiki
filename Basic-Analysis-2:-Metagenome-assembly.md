@@ -28,6 +28,6 @@ benefits of choosing a small kmer? And a big k-mer? \
 * Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 > Generally, it replaces some nucleotides within the reads with other ones, depending on some assumptions. The more specific mechanisms depend highly on the algorithm that is used, of which there are many, with drastic differences. One example would be the replacement of nucleotides based on expected k-mer frequencies.
 * How different do different assemblers perform for the same data?
-> The result depends on the algorithm implemented in the assembler, so there is no general answer. For similar settings the assemblers should produce similar results, but this is probably impossible to verify for all cases.
+> The result depends on the algorithm implemented in the assembler, so there is no general answer. For similar settings the assemblers should produce similar results, but this is impossible to verify.
 * Can you see any other letter appart from AGTC in your assembly? If so, what are those?
-> I cannot see any other letters. See [this script](https://github.com/slaide/genome_analysis/blob/master/assembly_and_qc/check_nucleotide_letters.py) that was used to answer this question.
+> I cannot see any other letters. See [this script](https://github.com/slaide/genome_analysis/blob/master/assembly_and_qc/check_nucleotide_letters.py) that was used to answer this question. (There could have been some letters N in the assembly, which are nucleotides that could not be unambiguously identified)
