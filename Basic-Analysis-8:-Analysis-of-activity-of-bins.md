@@ -96,6 +96,8 @@ Below is a table containing the expression levels of the 5 most highly expressed
 | 24 | 50 |     3519.29 | DNA-directed RNA polymerase subunit beta' |
 | 24 | 34 |     6543.57 | 3-ketoacyl-CoA thiolase |
 
+Note: The RPKM value is probably a better value to represent the expression level of the genes than just the number of mapped mRNA reads, which means that the list above does not necessarily actually contain the 5 most highly expressed genes per bin, rather the genes with the 5 highest values of mapped mRNA reads, though that is up to your definition of 'expression level of a gene'.
+
 # Questions
 
 
