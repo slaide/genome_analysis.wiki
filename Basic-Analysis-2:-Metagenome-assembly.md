@@ -14,7 +14,7 @@ you get any)?
 * What intermediate steps generate informative output about the assembly?
 > The only relevant output from an 'intermediate' step was this: `346472 contigs, total 291644318 bp, min 200 bp, max 266140 bp, avg 841 bp, N50 980 bp`, which was the last output from the program before it terminated.
 * How many contigs do you expect? How many do you obtain?
-> ???how many did i expect???? As seen above, the assembly produced `346472 contigs`.
+> I did not have any expectations regarding the number of contigs, since we do not yet know which organisms to expect in our metagenome. There is a formula ([Lander and Waterman 1988](https://pubmed.ncbi.nlm.nih.gov/3294162/)) that can be used to estimate the number of contigs of an assembly (that should be expected), though given our missing knowledge about the metagenome, we cannot calculate a value using that formula. As seen above, the assembly produced `346472 contigs`.
 * What is the difference between a ‘contig’ and a ‘unitig’?
 > A unitig is a group of reads that can be aligned in a way where they overlap each other (partially), with no gaps in the resulting sequence, and no mismatches. A contig contains multiple unitigs, also aligned in a way where there is no gap in the resulting sequence, though this resulting sequence may be the consensus of the unitigs (mismatches solved by using the most common base in that position).
 * What is the difference between a ‘contig’ and a ‘scaffold’?
