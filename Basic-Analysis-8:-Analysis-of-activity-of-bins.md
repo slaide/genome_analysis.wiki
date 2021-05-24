@@ -22,6 +22,7 @@ projects?
 relate to the type of sequencing data you are mapping?
 - What do you interpret from your read coverage differences across the genome?
 - Do you see big differences between replicates?
+> We do not have any replicates to answer this question.
 
 ## Post-Mapping Analysis (SAMTools)
 
